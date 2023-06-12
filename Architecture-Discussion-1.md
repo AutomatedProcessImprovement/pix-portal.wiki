@@ -37,3 +37,7 @@ List of **core services** from the process mining domain:
 
 - [gRPC](https://grpc.io)
 - [OpenAPI Generator](https://openapi-generator.tech)
+
+### Python
+
+- [Black](https://black.readthedocs.io/en/stable/) code formatter to unify our formatting throughout projects
