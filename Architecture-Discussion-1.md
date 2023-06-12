@@ -26,3 +26,14 @@ List of **core services** from the process mining domain:
 
 - Potentially big files might be transferred via HTTP several times unnecessarily. It would be good to avoid this (using a disk volume?)
 - If we delay Users Management implementation, how we can ensure that we can integrate it later?
+
+## Tools and technologies to consider
+
+### Operations
+
+- [Ansible](https://docs.ansible.com/ansible/latest/index.html) for setting up and configuring machines. As an example, Waiting Time Backend uses it for automated deployment: [deploy.yaml](https://github.com/AutomatedProcessImprovement/waiting-time-backend/blob/main/deploy.yaml), [hosts.yaml](https://github.com/AutomatedProcessImprovement/waiting-time-backend/blob/main/hosts.yaml), executed by the GitHub Actions' [deployment job](https://github.com/AutomatedProcessImprovement/waiting-time-backend/blob/main/.github/workflows/deploy.yaml)
+
+### Development
+
+- [gRPC](https://grpc.io)
+- [OpenAPI Generator](https://openapi-generator.tech)
