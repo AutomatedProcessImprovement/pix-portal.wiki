@@ -22,6 +22,7 @@
     - We use `flask` or `fastapi` with `uvicorn` for web servers.
     - OpenAPI specification is required for all the APIs. It would help to autogenerate client libraries (potentially, servers).
     - Databases are internal to its services.
+    - Commit and push code daily. Don't develop in a separate branch for days without merging. 
 
 6. Licenses
 
