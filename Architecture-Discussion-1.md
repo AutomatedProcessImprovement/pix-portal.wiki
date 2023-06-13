@@ -7,8 +7,9 @@ Whiteboard's snapshot:
 List of **utility services**:
 
 - Project Management: groups assets (files) and their users into more manageable components (projects)
-- Datastore
-- Users Management (incl. auth?)
+- Store
+- Users Management
+- Auth (authorisation + authentication)
 
 List of **core services** from the process mining domain:
 
