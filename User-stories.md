@@ -1,5 +1,3 @@
-# User stories
-
 1. As a user, I want to create a project, so that I can group simulations', discoveries' and other activities' results in one manageable chunk.
 
     Acceptance criteria:
