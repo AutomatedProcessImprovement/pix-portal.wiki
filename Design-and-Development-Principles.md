@@ -16,7 +16,15 @@
 
     - We don't optimize for performance unless it's necessary. Performance matters in the algorithms, not in the microservices.
 
-5. Development
+5. Service-based approach
+
+    - We choose the service-based approach to enforce the API-first development, ensure clear boundaries between different parts of the system, and to be able to throw away certain services and replace it with others without affecting the rest of the services.
+
+6. Scalability
+
+    - We don't expect the application to be highly scalable and serve hundreds of users simultaneously. However, it's good if a service can run several jobs in parallel or concurrently.
+
+7. Development
 
     - We use JavaScript, TypeScript and `React` for the frontend, and Python for the backend.
     - We use `flask` or `fastapi` with `uvicorn` for web servers.
@@ -24,6 +32,6 @@
     - Databases are internal to its services.
     - Commit and push code daily. Don't develop in a separate branch for days without merging. 
 
-6. Licenses
+8. Licenses
 
     - Any tool that we use should be free to use for commercial purposes.
