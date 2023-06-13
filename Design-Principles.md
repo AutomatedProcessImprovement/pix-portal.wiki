@@ -18,7 +18,7 @@
 
 5. Development
 
-    - We use JavaScript, TypeScript for the frontend, and Python for the backend.
+    - We use JavaScript, TypeScript and `React` for the frontend, and Python for the backend.
     - We use `flask` or `fastapi` with `uvicorn` for web servers.
     - OpenAPI specification is required for all the APIs. It would help to autogenerate client libraries (potentially, servers).
     - Databases are internal to its services.
