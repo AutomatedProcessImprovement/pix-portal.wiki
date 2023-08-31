@@ -4,7 +4,7 @@
 
 ##  Getting Started
 > ###  [[Development Environment Setup]]
-> ###  *[[Production Environment setup]]*
+> ###  [[Production Environment Setup]]
 
 
 ## Developer Notes
