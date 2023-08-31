@@ -1,6 +1,6 @@
 * [Home](Home)
   * [[Project and component description]]
-* [Getting Started](Getting Started)
+* [[Getting Started]]
   * [[Development Environment Setup]]
   * [[Production Environment Setup]]
 * [[Developer Notes]]
