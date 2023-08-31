@@ -1,13 +1,13 @@
 ##  About PIX
-> ###  [[Home]]
-> ###  [[Project and component description]]
+###  [[Home]]
+###  [[Project and component description]]
 
 
 ##  Getting Started
-> ###  [[Development Environment Setup]]
-> ###  [[Production Environment Setup]]
+###  [[Development Environment Setup]]
+###  [[Production Environment Setup]]
 
 
 ## Developer Notes
-> ### [[User stories]]
-> ### [[Architecture Discussion 1]]
+### [[User stories]]
+### [[Architecture Discussion 1]]
