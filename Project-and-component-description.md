@@ -1,4 +1,3 @@
-# Project and component description
 1. Zitadel
 
 Zitadel is responsible for handling the user management and security.
