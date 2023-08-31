@@ -8,11 +8,13 @@ One shouldn't need to log into Zitadel directly to use PIX, it is only meant to 
 
 Default login page.
 
-![[ZitadelLogin.png]]
+![ZitadelLogin](https://github.com/AutomatedProcessImprovement/process-improvement-explorer/assets/43341402/e99a7506-e0e6-4e37-9989-fa3f76fb7979)
+
 
 User overview after logging in as admin user.
 
-![[UserOverview.png]]
+![UserOverview](https://github.com/AutomatedProcessImprovement/process-improvement-explorer/assets/43341402/6d3ed156-9ff1-40a5-a597-4f2880304961)
+
 
 ---
 ## PIX application
@@ -30,7 +32,8 @@ The PIX application consists of two distinct supermodules:
 	On this page, the user can see "folders" containing their existing projects and can also create a new project by clicking the "Create new project" button.
 	An existing project can be clicked to open the list of files that are related to the project. A project and all of its related files can also be deleted and the name of the project can also easily be changed.
 	
-	![[myprojects.jpg]]
+![myprojects](https://github.com/AutomatedProcessImprovement/process-improvement-explorer/assets/43341402/a1fe21a0-c1f9-4db2-80ce-848869ae39f6)
+
 
 	After opening a project folder, the user will see the project specific screen.
 	Here, the user can upload new files by selecting a file from their system and adding a tag to the file. Download uploaded files, change their names, and delete them.
@@ -41,8 +44,8 @@ The PIX application consists of two distinct supermodules:
 	- Simod -> Event Log tagged file.
 	- Prosimos -> BPMN tagged file and Sim Model tagged file.
 	- Optimos -> BPMN tagged file, Sim Model tagged file and Cons Model tagged file.
-	
-	![[projectspecific.jpg]]
+
+![projectspecific](https://github.com/AutomatedProcessImprovement/process-improvement-explorer/assets/43341402/da03a2a5-0870-41ff-a9e5-31da4ac42f9a)
 
 	B. Simod
 		In Development.
