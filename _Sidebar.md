@@ -1,9 +1,9 @@
-* #### [Home](Home)
+* [Home](Home)
   * [[Project and component description]]
-* #### [[Getting Started]]
+* [[Getting Started]]
   * [[Development Environment Setup]]
   * [[Production Environment Setup]]
-* #### [[Developer Notes]]
+* [[Developer Notes]]
   * [[Design and Development Principles]]
   * [[User stories]]
   * [[Architecture Discussion 1]]
