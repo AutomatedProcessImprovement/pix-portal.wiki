@@ -16,7 +16,12 @@ Optimos is a Business Process Optimisation Engine that support differentiated re
 ---
 
 Content:
-
-1. [[Project and component description]]
-2. [[Development Environment Setup]]
-3. [[Production environment setup]]
+* [Home](Home)
+  * [[Project and component description]]
+* [[Getting Started]]
+  * [[Development Environment Setup]]
+  * [[Production Environment Setup]]
+* [[Developer Notes]]
+  * [[Design and Development Principles]]
+  * [[User stories]]
+  * [[Architecture Discussion 1]]
