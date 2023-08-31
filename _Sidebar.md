@@ -9,5 +9,6 @@
 
 
 ## Developer Notes
+### [[Design and Development Principles]]
 ### [[User stories]]
 ### [[Architecture Discussion 1]]
