@@ -1,4 +1,5 @@
 ##  About PIX
+> ###  [[Home]]
 > ###  [[Project and component description]]
 
 
