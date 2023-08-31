@@ -1,5 +1,3 @@
-# Getting Started
-
 > Setting up the development environment:
 
 [[Development Environment Setup]]
