@@ -147,7 +147,7 @@ services:
       - POSTGRES_DB=pix  
     ports:  
       - '5432:5432'    
-    volumes:  
+volumes:  
       - db:/var/lib/postgresql/data
 ```
 
