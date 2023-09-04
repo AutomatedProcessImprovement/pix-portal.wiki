@@ -146,7 +146,8 @@ services:
       - POSTGRES_PASSWORD=postgres  
       - POSTGRES_DB=pix  
     ports:  
-      - '5432:5432'    volumes:  
+      - '5432:5432'    
+    volumes:  
       - db:/var/lib/postgresql/data
 ```
 
