@@ -1,4 +1,4 @@
-
+_Note: Dont forget to pull the repository from Github before starting here :)_
 The project is split into two development phases:
 
 - Design and development
