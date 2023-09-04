@@ -137,6 +137,7 @@ Starting the database is simple; You take the docker-compose.yaml file from the 
 
 ``` yaml
 version: '3.8'  
+
 services:  
   db:  
     image: postgres  
@@ -147,8 +148,12 @@ services:
       - POSTGRES_DB=pix  
     ports:  
       - '5432:5432'    
-volumes:  
+    volumes:  
       - db:/var/lib/postgresql/data
+
+volumes:
+  db:
+    driver: local
 ```
 
 ##### 2. Backend
