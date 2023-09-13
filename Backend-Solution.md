@@ -1,8 +1,6 @@
-# Backend Solution
+# Architecture
 
-## Architecture
-
-### Hybrid approach
+## Hybrid approach
 
 Monolithical web server with background jobs and external services:
 
@@ -74,7 +72,7 @@ flowchart LR
     end
 ```
 
-### Event-driven approach using microservices
+## Event-driven approach using microservices
 
 ```mermaid
 flowchart LR
@@ -127,9 +125,9 @@ flowchart LR
 - Distribute batch processes across multiple machines (e.g., BPS discovery on several machines, simulation on several machines, etc.)
 - Should each processor call an external service or should it use the underlying tool directly?
 
-## Waiting Time Analysis
+# Waiting Time Analysis
 
-### Workflow
+## Workflow
 
 ```mermaid
 flowchart LR
@@ -143,7 +141,7 @@ flowchart LR
 
 ```
 
-### File upload sequence diagram
+## File upload sequence diagram
 
 ```mermaid
 sequenceDiagram
@@ -167,7 +165,7 @@ sequenceDiagram
     Frontend -->> User: event log uploaded
 ```
 
-### Analysis sequence diagram
+## Analysis sequence diagram
 
 ```mermaid
 sequenceDiagram
