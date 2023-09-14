@@ -140,6 +140,7 @@ flowchart LR
         assets
         kafka
         notifier
+        post-processor
     end
 
     subgraph node2[simod1.cloud.ut.ee]
@@ -154,5 +155,7 @@ flowchart LR
     kafka -- 2. new job --> simod-worker1 & simod-worker2
     simod-worker1 & simod-worker2 -- 3. save results --> assets
     simod-worker1 & simod-worker2 -- 4. job result --> kafka
-    kafka -- 5. notify user --> notifier
+    kafka -- 5. post-process --> post-processor 
+    post-processor -- 6. update requests --> requests
+    post-processor -- 7. notify user --> notifier
 ```
