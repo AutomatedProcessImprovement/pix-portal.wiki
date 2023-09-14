@@ -14,7 +14,9 @@ flowchart LR
 
 ```
 
-# File upload sequence diagram
+# Sequence Diagrams
+
+## File upload sequence diagram
 
 ```mermaid
 sequenceDiagram
@@ -38,7 +40,7 @@ sequenceDiagram
     Frontend -->> User: event log uploaded
 ```
 
-# Analysis sequence diagram
+## Analysis sequence diagram
 
 ```mermaid
 sequenceDiagram
