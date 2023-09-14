@@ -19,9 +19,9 @@
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
 | GET | /processing-requests | | | | Admin |
-| POST | /processing-requests | | processing-request model | Creates a processing request and starts its execution | Private |
+| POST | /processing-requests | | processing request model | Creates a processing request and starts its execution | Private |
 | GET | /processing-requests/:id | | | | Private |
-| PUT | /processing-requests/:id | | | | Private |
+| PUT | /processing-requests/:id | | | processing request model | Private |
 | DELETE | /processing-requests/:id | | | | Private |
 | GET | /processing-requests/:id/user | | | | Private |
 | GET | /processing-requests/:id/project | | | | Private |
@@ -37,7 +37,7 @@
 | POST | /users | | user model | | Public |
 | GET | /users/:email | | | | Private |
 | GET | /users/:id | | | | Private |
-| PUT | /users/:id | | | | Private |
+| PUT | /users/:id | | | user model | Private |
 | DELETE | /users/:id | | | | Private |
 | GET | /users/:id/projects | | | | Private |
 | GET | /users/:id/processing-requests | | | | Private |
@@ -49,7 +49,7 @@
 | GET | /projects | | | | Admin |
 | POST | /projects | | project model | | Public |
 | GET | /projects/:id | | | Full information | Private |
-| PUT | /projects/:id | | | | Private |
+| PUT | /projects/:id | | | project model | Private |
 | DELETE | /projects/:id | | | | Private |
 | GET | /projects/:id/users | | | | Private |
 | POST | /projects/:id/users | | user id | Add a user to the project | Private |
@@ -66,7 +66,7 @@
 | GET | /assets | | | | Admin |
 | POST | /assets | | asset model | | Public |
 | GET | /assets/:id | | | | Private |
-| PUT | /assets/:id | | | | Private |
+| PUT | /assets/:id | | | asset model | Private |
 | DELETE | /assets/:id | | | | Private |
 | GET | /assets/:id/location | | | | Private |
 | GET | /assets/:id/project | | | | Private |
