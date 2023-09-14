@@ -1,11 +1,11 @@
-# Architectural Approaches
-
-## Workflow
+# Workflow
 
 ```mermaid
 flowchart LR
     upload[Upload a log] --> discover[Discover BPS model] --> save[Save BPS model] --> examine[Examine BPMN] & use[Use BPS model for simulation]
 ```
+
+# Architectural Approaches
 
 ## P2P communication
 
