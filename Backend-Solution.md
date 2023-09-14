@@ -189,7 +189,7 @@ flowchart LR
     simod-worker2 -- 4. job result --> kafka
 ```
 
-## Data Model
+# Data Model
 
 Data models for services:
 
