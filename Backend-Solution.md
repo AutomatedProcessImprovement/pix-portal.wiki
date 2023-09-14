@@ -158,7 +158,40 @@ flowchart LR
     gateway -- 6. save results --> assets
 ```
 
-# Waiting Time Analysis
+## Distributed messaging: New BPS Discovery Request
+
+```mermaid
+flowchart LR
+    subgraph node1[pix.cloud.ut.ee]
+        webserver
+        gateway
+        assets
+        kafka
+    end
+
+    subgraph node2[simod1.cloud.ut.ee]
+        simod-worker1
+    end
+
+    subgraph node3[simod2.cloud.ut.ee]
+        simod-worker2
+    end
+
+    frontend -- 1. new job --> gateway -- 1. new job --> webserver -- 1. new job --> kafka
+
+    kafka -- 2. new job --> simod-worker1
+    kafka -- 2. new job --> simod-worker2
+
+    simod-worker1 -- 3. save results --> gateway -- 3. save results --> assets
+    simod-worker2 -- 3. save results --> gateway -- 3. save results --> assets
+
+    simod-worker1 -- 4. job result --> kafka
+    simod-worker2 -- 4. job result --> kafka
+```
+
+# Use case 1: Waiting Time Analysis
+
+WTA workflow is the first core use case we want to cover. It engages all our current core services: WTA, simulation, BPS discovery.
 
 ## Workflow
 
