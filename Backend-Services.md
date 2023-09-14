@@ -47,7 +47,7 @@
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
 | GET | /projects | | | | Admin |
-| POST | /projects | | project model | | Public |
+| POST | /projects | | project model | | Private |
 | GET | /projects/:id | | | Full information | Private |
 | PUT | /projects/:id | | | project model | Private |
 | DELETE | /projects/:id | | | | Private |
@@ -64,7 +64,7 @@
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
 | GET | /assets | | | | Admin |
-| POST | /assets | | asset model | | Public |
+| POST | /assets | | asset model | | Private |
 | GET | /assets/:id | | | | Private |
 | PUT | /assets/:id | | | asset model | Private |
 | DELETE | /assets/:id | | | | Private |
@@ -77,7 +77,7 @@
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
 | GET | /files | | | | Admin |
-| POST | /files | | bytes | Upload a file | Public |
+| POST | /files | | bytes | Upload a file | Private |
 | GET | /files/:id | | | | Private |
 | DELETE | /files/:id | | | | Private |
 | GET | /files/:id/location | | | Returns URL of the file | Private |
