@@ -72,7 +72,7 @@
 | GET | /assets/:id/project | | | | Private |
 | GET | /assets/:id/processing-requests | | | | Private |
 
-## FileStorageService
+## FileService
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
