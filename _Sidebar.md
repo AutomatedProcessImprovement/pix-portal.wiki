@@ -7,6 +7,7 @@
 * [[Developer Notes]]
   * [[Design and Development Principles]]
   * [[User stories]]
+* [[System Design]]
   * [[Architecture Discussion 1]]
   * [[Use Case 1: Waiting Time Analysis]]
   * [[Use Case 2: BPS Discovery]]
