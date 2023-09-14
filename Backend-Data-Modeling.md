@@ -4,6 +4,7 @@ Data models for backend services:
 - UserService
 - ProjectService
 - AssetService
+- FileService
 - NotificationService
 
 ```mermaid
@@ -53,10 +54,18 @@ erDiagram
         enum type
         string projectID
         string[] processingRequestsIDs
-        url location
+        string fileID
         datetime creationTime
         datetime modificationTime
         datetime deletionTime
+    }
+
+    File {
+        string id
+        datetime creationTime
+        datetime deletionTime
+        string contentHash
+        url location
     }
 
     Notification {
@@ -72,6 +81,8 @@ erDiagram
     User }|--o{ Notification : receive
     
     Project ||--o{ Asset : owns
+
+    Asset ||--|| File : has
 
     User ||--o{ ProcessingRequest : initiates
     ProcessingRequest ||--o{ Asset : "uses and produces"
