@@ -4,7 +4,7 @@
 - UserService
 - ProjectService
 - AssetService
-- FileStorageService
+- FileService
 - NotificationService
 - AuthService
 
