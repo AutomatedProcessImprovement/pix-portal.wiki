@@ -1,12 +1,12 @@
 # Services
 
+- AuthService
 - ProcessingRequestService
 - UserService
 - ProjectService
 - AssetService
 - FileService
 - NotificationService
-- AuthService
 
 ## AuthService
 
@@ -81,3 +81,13 @@
 | GET | /files/:id | | | | Private |
 | DELETE | /files/:id | | | | Private |
 | GET | /files/:id/location | | | | Private |
+
+## NotificationService
+
+| Verb | Endpoint | Params | Body | Description | Access |
+|------|----------|--------|------|-------------|--------|
+| GET | /notifications | | | | Admin |
+| POST | /notifications | | notification model | Create a notification and trigger its delivery | Private |
+| GET | /notifications/:id | | | | Private |
+| GET | /notifications/:id/user | | | | Private |
+| GET | /notifications/:id/status | | | | Private |
