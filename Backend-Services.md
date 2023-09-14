@@ -80,7 +80,8 @@
 | POST | /files | | bytes | Upload a file | Public |
 | GET | /files/:id | | | | Private |
 | DELETE | /files/:id | | | | Private |
-| GET | /files/:id/location | | | | Private |
+| GET | /files/:id/location | | | Returns URL of the file | Private |
+| GET | /files/:id/content | | | Returns bytes | Private |
 
 ## NotificationService
 
