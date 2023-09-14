@@ -18,7 +18,7 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /processing-requests | | | | Admin |
+| GET | /processing-requests | by_user_id (optional), by_project_id (optional) | | | Admin |
 | POST | /processing-requests | | processing request model | Creates a processing request and starts its execution | Private |
 | GET | /processing-requests/:id | | | | Private |
 | PUT | /processing-requests/:id | | | processing request model | Private |
@@ -46,7 +46,7 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /projects | | | | Admin |
+| GET | /projects | by_user_id (optional) | | | Admin |
 | POST | /projects | | project model | | Private |
 | GET | /projects/:id | | | Full information | Private |
 | PUT | /projects/:id | | | project model | Private |
