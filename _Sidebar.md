@@ -8,6 +8,7 @@
   * [[Design and Development Principles]]
   * [[User stories]]
   * [[Architecture Discussion 1]]
-  * [[Use case 1: Waiting Time Analysis]]
+  * [[Use Case 1: Waiting Time Analysis]]
+  * [[Use Case 2: BPS Discovery]]
   * [[Backend Architecture]]
   * [[Backend Data Modeling]]
