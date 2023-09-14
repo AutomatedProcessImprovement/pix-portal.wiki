@@ -1,12 +1,5 @@
 Data models for backend services:
 
-- ProcessingRequestService
-- UserService
-- ProjectService
-- AssetService
-- FileService
-- NotificationService
-
 ```mermaid
 erDiagram
     ProcessingRequest {
