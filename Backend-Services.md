@@ -31,7 +31,7 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /users | by_processing_request_id (optional), by_notification_id (optional) | | | Admin |
+| GET | /users | by_processing_request_id (optional), by_notification_id (optional), by_project_id (optional) | | | Admin |
 | POST | /users | | user model | | Public |
 | GET | /users/:email | | | | Private |
 | GET | /users/:id | | | | Private |
