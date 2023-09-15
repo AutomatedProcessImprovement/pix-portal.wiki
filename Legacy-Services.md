@@ -1,3 +1,5 @@
+There is one backend service that plays the role of files, users, and projects services.
+
 ## Files
 
 | Verb | Endpoint | Params | Body | Description | Access |
