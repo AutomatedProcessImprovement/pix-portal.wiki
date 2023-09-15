@@ -18,7 +18,7 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /processing-requests | by_user_id (optional), by_project_id (optional), by_asset_id (optional) | | Get all records or filter them using params | Admin, System |
+| GET | /processing-requests | by_user_id (optional), by_project_id (optional), by_asset_id (optional) | | Get all records or filter them using params | Admin |
 | POST | /processing-requests | | processing request model | Creates a processing request and starts its execution | Private |
 | GET | /processing-requests/:id | | | | Private |
 | PUT | /processing-requests/:id | | | processing request model | Private |
@@ -58,7 +58,7 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /assets | by_project_id (optional), by_processing_request_id (optional) | | Get all records or filter them using params | Admin, System |
+| GET | /assets | by_project_id (optional), by_processing_request_id (optional) | | Get all records or filter them using params | Admin |
 | POST | /assets | | asset model | | Private |
 | GET | /assets/:id | | | | Private |
 | PUT | /assets/:id | | | asset model | Private |
