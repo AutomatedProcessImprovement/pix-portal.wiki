@@ -18,13 +18,11 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /processing-requests | by_user_id (optional), by_project_id (optional) | | | Admin |
+| GET | /processing-requests | by_user_id (optional), by_project_id (optional), by_asset_id (optional) | | Get all records or filter them using params | Admin, System |
 | POST | /processing-requests | | processing request model | Creates a processing request and starts its execution | Private |
 | GET | /processing-requests/:id | | | | Private |
 | PUT | /processing-requests/:id | | | processing request model | Private |
 | DELETE | /processing-requests/:id | | | | Private |
-| GET | /processing-requests/:id/user | | | | Private |
-| GET | /processing-requests/:id/project | | | | Private |
 | GET | /processing-requests/:id/input-assets | | | | Private |
 | GET | /processing-requests/:id/output-assets | | | | Private |
 | POST | /processing-requests/:id/output-assets | | asset id | Add an asset to the output | Private |
@@ -33,20 +31,18 @@
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /users | | | | Admin |
+| GET | /users | by_processing_request_id (optional), by_notification_id (optional) | | | Admin |
 | POST | /users | | user model | | Public |
 | GET | /users/:email | | | | Private |
 | GET | /users/:id | | | | Private |
 | PUT | /users/:id | | | user model | Private |
 | DELETE | /users/:id | | | | Private |
-| GET | /users/:id/projects | | | | Private |
-| GET | /users/:id/processing-requests | | | | Private |
 
 ## ProjectService
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /projects | by_user_id (optional) | | | Admin |
+| GET | /projects | by_user_id (optional), by_processing_request_id (optional), by_asset_id (optional) | | | Admin |
 | POST | /projects | | project model | | Private |
 | GET | /projects/:id | | | Full information | Private |
 | PUT | /projects/:id | | | project model | Private |
@@ -57,20 +53,17 @@
 | GET | /projects/:id/assets | | | | Private |
 | POST | /projects/:id/assets | | asset id | | Private |
 | DELETE | /projects/:id/assets | | asset id | | Private |
-| GET | /projects/:id/processing-requests | | | | Private |
 
 ## AssetService
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /assets | | | | Admin |
+| GET | /assets | by_project_id (optional), by_processing_request_id (optional) | | Get all records or filter them using params | Admin, System |
 | POST | /assets | | asset model | | Private |
 | GET | /assets/:id | | | | Private |
 | PUT | /assets/:id | | | asset model | Private |
 | DELETE | /assets/:id | | | | Private |
 | GET | /assets/:id/location | | | | Private |
-| GET | /assets/:id/project | | | | Private |
-| GET | /assets/:id/processing-requests | | | | Private |
 
 ## FileService
 
@@ -90,5 +83,4 @@
 | GET | /notifications | | | | Admin |
 | POST | /notifications | | notification model | Create a notification and trigger its delivery | Private |
 | GET | /notifications/:id | | | | Private |
-| GET | /notifications/:id/user | | | | Private |
 | GET | /notifications/:id/status | | | | Private |
