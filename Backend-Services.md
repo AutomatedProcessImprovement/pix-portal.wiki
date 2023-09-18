@@ -66,7 +66,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 | DELETE | /assets/:id | | | | Private |
 | GET | /assets/:id/location | | | | Private |
 
-## FileService
+## Files
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
