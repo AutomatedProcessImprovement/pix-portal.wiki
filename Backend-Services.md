@@ -19,6 +19,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 | POST | /auth/jwt/forgot-password | |  | Creates a token for resetting the password | Public |
 | POST | /auth/jwt/reset-password | |  | Resets the password given the token | Private |
 | POST | /auth/jwt/request-verify-token | |  |  | Public |
+| POST | /auth/jwt/verify-token | |  | Verifies if the authorization header contains a valid JWT token. Used by other microservices to authenticate the user. | Private |
 | POST | /auth/jwt/verify | |  |  | Public |
 | GET | /users/me | |  |  | Private |
 | PATCH | /users/me | |  |  | Private |
