@@ -77,6 +77,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 | DELETE | /files/:id | | | | Private |
 | GET | /files/:id/location | | | Returns URL of the file | Private |
 | GET | /files/:id/content | | | Returns bytes | Private |
+| GET | /blobs/:content_hash | | | Returns bytes by the content hash | Private |
 
 ## NotificationService
 
