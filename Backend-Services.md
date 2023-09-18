@@ -72,6 +72,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 |------|----------|--------|------|-------------|--------|
 | GET | /files | | | | Admin |
 | POST | /files | | bytes | Upload a file | Private |
+| POST | /files/upload | | Form | Upload a file through form | Private |
 | GET | /files/:id | | | | Private |
 | DELETE | /files/:id | | | | Private |
 | GET | /files/:id/location | | | Returns URL of the file | Private |
