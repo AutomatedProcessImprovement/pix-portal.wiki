@@ -9,6 +9,8 @@
 
 ## Users + Auth
 
+See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
+
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
 | POST | /auth/jwt/login |  | username (form), password (form) | Issues a JWT token | Public |
