@@ -1,18 +1,28 @@
-# HTTP Interface
+# HTTP Interface for Services
 
-- AuthService
+- Users + Auth
 - ProcessingRequestService
-- UserService
 - ProjectService
 - AssetService
 - FileService
 - NotificationService
 
-## AuthService
+## Users + Auth
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| POST | /login | | email, passwordhash | Issues a JWT token | Public |
+| POST | /auth/jwt/login |  | username (form), password (form) | Issues a JWT token | Public |
+| POST | /auth/jwt/logout | |  |  | Private |
+| POST | /auth/jwt/register | | user model |  | Public |
+| POST | /auth/jwt/forgot-password | |  | Creates a token for resetting the password | Public |
+| POST | /auth/jwt/reset-password | |  | Resets the password given the token | Private |
+| POST | /auth/jwt/request-verify-token | |  |  | Public |
+| POST | /auth/jwt/verify | |  |  | Public |
+| GET | /users/me | |  |  | Private |
+| PATCH | /users/me | |  |  | Private |
+| GET | /users/:id | |  |  | Superuser |
+| PATCH | /users/:id | |  |  | Superuser |
+| DELETE | /users/:id | |  |  | Superuser |
 
 ## ProcessingRequestService
 
@@ -26,17 +36,6 @@
 | GET | /processing-requests/:id/input-assets | | | | Private |
 | GET | /processing-requests/:id/output-assets | | | | Private |
 | POST | /processing-requests/:id/output-assets | | asset id | Add an asset to the output | Private |
-
-## UserService
-
-| Verb | Endpoint | Params | Body | Description | Access |
-|------|----------|--------|------|-------------|--------|
-| GET | /users | by_processing_request_id (optional), by_notification_id (optional), by_project_id (optional) | | | Admin |
-| POST | /users | | user model | | Public |
-| GET | /users/:email | | | | Private |
-| GET | /users/:id | | | | Private |
-| PUT | /users/:id | | | user model | Private |
-| DELETE | /users/:id | | | | Private |
 
 ## ProjectService
 
