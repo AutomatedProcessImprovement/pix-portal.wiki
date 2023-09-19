@@ -1,5 +1,3 @@
-# Web Application Security Policy Draft
-
 1. All users must create unique email-based logins which are authenticated via secure protocols.
 1. Passwords should contain a mix of uppercase, lowercase, numeric and special characters and be a minimum length.
 1. Email verification should be used to confirm the user's email address.
