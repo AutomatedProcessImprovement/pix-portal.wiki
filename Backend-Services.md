@@ -63,7 +63,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 | GET | /assets | by_project_id (optional), by_processing_request_id (optional) | | Get all records or filter them using params | Admin |
 | POST | /assets | | asset model | | Private |
 | GET | /assets/:id | | | | Private |
-| PUT | /assets/:id | | | asset model | Private |
+| PATCH | /assets/:id | | | updated assets fields | Private |
 | DELETE | /assets/:id | | | | Private |
 | GET | /assets/:id/location | | | | Private |
 
