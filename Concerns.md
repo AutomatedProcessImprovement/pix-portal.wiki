@@ -4,7 +4,7 @@
     
   **Solution**: don't use the user's token, but still pass user's information in the request headers.
 
-- [ ] **Topic**: Data coupling
+- [ ] **Topic**: Data coupling.
 
   **Problem**: When an assets gets deleted, we need to delete the dependent file, but the assets microservice doesn't have the database access to files.
 
