@@ -8,4 +8,4 @@
 
   **Problem**: When an assets gets deleted, we need to delete the dependent file, but the assets microservice doesn't have the database access to files.
 
-  **Solution**: Call the files service or handle it in the layer above, e.g., API Composition layer [see more](https://microservices.io/patterns/data/api-composition.html).
+  **Solution**: Call the files service or handle it in the layer above, e.g., API Composition layer [see more](https://microservices.io/patterns/data/api-composition.html). The current approach is to add a piece of dependent functionality to the microservice that requires it. For example, the assets service has the file service as a dependency to call the file service when the coupling is needed. 
