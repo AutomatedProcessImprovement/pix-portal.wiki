@@ -44,7 +44,7 @@ See more at https://fastapi-users.github.io/fastapi-users/12.1/usage/routes/
 
 | Verb | Endpoint | Params | Body | Description | Access |
 |------|----------|--------|------|-------------|--------|
-| GET | /projects | by_user_id (optional), by_processing_request_id (optional) | | | Admin |
+| GET | /projects | by_user_id (optional) | | | Admin |
 | POST | /projects | | project model | | Private |
 | GET | /projects/:id | | | Full information | Private |
 | PUT | /projects/:id | | | project model | Private |
