@@ -16,6 +16,7 @@
   * [[Backend Architecture]]
   * [[Backend Data Modeling]]
   * [[Backend Services]]
+  * [[Kronos Design]]
   * [[Concerns]]
   * [[Legacy Services]]
 * Policies
