@@ -1,6 +1,6 @@
 * [Home](Home)
 
-* Archive
+* Archive (ignore this, for history reasons only)
   * Jonas' Notes
     * [[Project and component description]]
     * Getting Started
